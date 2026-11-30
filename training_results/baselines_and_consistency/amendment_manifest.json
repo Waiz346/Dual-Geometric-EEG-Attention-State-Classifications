@@ -1,0 +1,22 @@
+{
+  "amendment_date": "2026-10-10",
+  "created": "2026-11-03T22:06:21",
+  "motivation": "COUNCIL_PROJECT_EVALUATION.md sections 3, 10 and 11",
+  "primary_signature": "085e7a170d4ff34af88fc4f3ffc8543a7c5d4b1b1c1ad94f38ccebfb72f798ca",
+  "primary_code_sha256": "ad420365053bcb72c0bb07a10485754cdc58d929bbf7366baa70afc2c683fe28",
+  "amendment_code_sha256": "7f4f355584cadd05a9b96adec93355af0339e15abbf41179fa36e0abb6c20f24",
+  "sklearn": "1.9.1",
+  "baseline": {
+    "estimator": "sklearn.linear_model.LogisticRegression",
+    "penalty": "l2",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "tol": 1e-06,
+    "features": "fold-standardized 112 tangent + 28 log-variance coordinates (140)",
+    "selection": "none; fixed before fitting, no inner or outer tuning"
+  },
+  "frozen_primary_unchanged": true,
+  "interpretation": "A1 contextualises neural complexity; it is not part of the frozen primary contrasts. A2 measures decision consistency across seeds, not representation stability."
+}

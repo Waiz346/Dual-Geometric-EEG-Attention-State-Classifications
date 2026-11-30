@@ -1,0 +1,576 @@
+{
+  "signature": "913028a65aa9557ab4517d11991b7954e2086c5a7f0eb17dcb0e2af193ef7a34",
+  "version": "dual-geometric-eeg-loso-pipeline",
+  "code_sha256": "d2a3e98ec58405d353567ebee5295120dfe5b81d4305fde6ffb053182bbc075e",
+  "config": {
+    "protocol": "primary",
+    "fs": 128,
+    "window_sec": 15.0,
+    "step_sec": 2.0,
+    "duration_policy": "minimum_30min",
+    "notch": true,
+    "notch_hz": 50.0,
+    "notch_q": 30.0,
+    "calibration_sec": 120.0,
+    "epochs": 75,
+    "schedule_horizon": 75,
+    "patience": 12,
+    "min_delta": 1e-05,
+    "batch_size": 64,
+    "inference_batch_size": 512,
+    "lr": 0.0005,
+    "min_lr": 1e-05,
+    "weight_decay": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-08,
+    "std_epsilon": 1e-08,
+    "riemann_mean_tolerance": 1e-08,
+    "riemann_mean_maxiter": 500,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "causal_span_sec": 16.0,
+    "retrospective_radius_sec": 8.0,
+    "smoke": false
+  },
+  "visualization_code_sha256": "cfea5b923f84f7cea7d87dbd4d3f4dc0ece49b5240bd2896d82ec98dbff22b5e",
+  "source_documents": {},
+  "inventory": [
+    {
+      "record_id": 1,
+      "subject": 1,
+      "trial": 1,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record1.mat",
+      "sha256": "8873ff1f80df3a7e55e58238b6d09221c177fb260e3004449526728fb74f7faf",
+      "samples": 308868,
+      "duration_sec": 2413.03125,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 308868
+    },
+    {
+      "record_id": 2,
+      "subject": 1,
+      "trial": 2,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record2.mat",
+      "sha256": "bd57f1cbf3e5c5575c3915b971e696839a0c7f401bf2cb338553ffb88689ff5f",
+      "samples": 366020,
+      "duration_sec": 2859.53125,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 366020
+    },
+    {
+      "record_id": 3,
+      "subject": 1,
+      "trial": 3,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record3.mat",
+      "sha256": "d2bb517ebbaf67657cc990f60d876de1d26c629755254c1070889683bf8042f5",
+      "samples": 357224,
+      "duration_sec": 2790.8125,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 357224
+    },
+    {
+      "record_id": 4,
+      "subject": 1,
+      "trial": 4,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record4.mat",
+      "sha256": "7d0ddad97651924434f9f4699538f1617b34ef9dd744f82924b3129893bba55a",
+      "samples": 380344,
+      "duration_sec": 2971.4375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 380344
+    },
+    {
+      "record_id": 5,
+      "subject": 1,
+      "trial": 5,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record5.mat",
+      "sha256": "09dc9ae254de9b1c00f50fdab090a6987782b3e308ad652580cc6e11167c9431",
+      "samples": 351204,
+      "duration_sec": 2743.78125,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 351204
+    },
+    {
+      "record_id": 6,
+      "subject": 1,
+      "trial": 6,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record6.mat",
+      "sha256": "94d50ac29506494f0c8f38ccd1d390e2b92881d1a76892fa08d0b2d9acb24572",
+      "samples": 288752,
+      "duration_sec": 2255.875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 288752
+    },
+    {
+      "record_id": 7,
+      "subject": 1,
+      "trial": 7,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record7.mat",
+      "sha256": "36e11a46e7cac762c7d6055a58e9e92339582ff6c1f3a6dc6ce63bdda70a73d5",
+      "samples": 398816,
+      "duration_sec": 3115.75,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 398816
+    },
+    {
+      "record_id": 8,
+      "subject": 2,
+      "trial": 1,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record8.mat",
+      "sha256": "4a8cceb411ea932ed23b42668733f5de7c0cb7b9b0176e78965a623bba97fbb7",
+      "samples": 365888,
+      "duration_sec": 2858.5,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 365888
+    },
+    {
+      "record_id": 9,
+      "subject": 2,
+      "trial": 2,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record9.mat",
+      "sha256": "00c13bc8f09f7da81570eb22f89311c336c918112f163d3589b34dbf38c3ab9b",
+      "samples": 388788,
+      "duration_sec": 3037.40625,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 388788
+    },
+    {
+      "record_id": 10,
+      "subject": 2,
+      "trial": 3,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record10.mat",
+      "sha256": "71dcb42ba2a609bbd912aef720e42c8c8bbd6b707c6f39433f542a463531ab63",
+      "samples": 381340,
+      "duration_sec": 2979.21875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 381340
+    },
+    {
+      "record_id": 11,
+      "subject": 2,
+      "trial": 4,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record11.mat",
+      "sha256": "bd68aca8035d25d578822405a54aab743f9d6eac395d64f8af8977b9cd1c29b6",
+      "samples": 391624,
+      "duration_sec": 3059.5625,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 391624
+    },
+    {
+      "record_id": 12,
+      "subject": 2,
+      "trial": 5,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record12.mat",
+      "sha256": "8937710840c2a4109b6e8c29c7454f8a89c1d46e1155739bfe40e8702cd4e2aa",
+      "samples": 356728,
+      "duration_sec": 2786.9375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 356728
+    },
+    {
+      "record_id": 13,
+      "subject": 2,
+      "trial": 6,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record13.mat",
+      "sha256": "95c9f765f60f2d30fe2b4781ddcb9a4f1b3f5d57b24b1d403784b0fa3f0072b5",
+      "samples": 373304,
+      "duration_sec": 2916.4375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 373304
+    },
+    {
+      "record_id": 14,
+      "subject": 2,
+      "trial": 7,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record14.mat",
+      "sha256": "d92ccd361f73d9eb60c293fa8197cb82d22e56b32611202c1b7d312252dd8d11",
+      "samples": 345164,
+      "duration_sec": 2696.59375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 345164
+    },
+    {
+      "record_id": 15,
+      "subject": 3,
+      "trial": 1,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record15.mat",
+      "sha256": "e8be8306674c32c31b0adc87eca71c945ef7111fcc3ed3f2e00b7d2b09ef77da",
+      "samples": 359164,
+      "duration_sec": 2805.96875,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 359164
+    },
+    {
+      "record_id": 16,
+      "subject": 3,
+      "trial": 2,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record16.mat",
+      "sha256": "d238f5460f77b7f7a30d2fd964640141bf7ac0cb6806f7ec31999d7a6a5ec0f8",
+      "samples": 234372,
+      "duration_sec": 1831.03125,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 234372
+    },
+    {
+      "record_id": 17,
+      "subject": 3,
+      "trial": 3,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record17.mat",
+      "sha256": "e8efbb4eb003d3aafe492f6364513af3209be9a474d7fa0ea7cfd54df7da7e40",
+      "samples": 443972,
+      "duration_sec": 3468.53125,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 443972
+    },
+    {
+      "record_id": 18,
+      "subject": 3,
+      "trial": 4,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record18.mat",
+      "sha256": "0df8904fae2774fe226f27f90744abdc09a58f63caaff047e52724eb97824ff1",
+      "samples": 361840,
+      "duration_sec": 2826.875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 361840
+    },
+    {
+      "record_id": 19,
+      "subject": 3,
+      "trial": 5,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record19.mat",
+      "sha256": "2464cd1e3f43198927a036eabec7339555d33941514e45ed02258f10cc47e61a",
+      "samples": 333236,
+      "duration_sec": 2603.40625,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 333236
+    },
+    {
+      "record_id": 20,
+      "subject": 3,
+      "trial": 6,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record20.mat",
+      "sha256": "019b76e2dbfd9deeb3195e89ffcbdfe5c0c3c9c3422db0506f6e9ac8e153fc71",
+      "samples": 396812,
+      "duration_sec": 3100.09375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 396812
+    },
+    {
+      "record_id": 21,
+      "subject": 3,
+      "trial": 7,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record21.mat",
+      "sha256": "8fc39064143dc4972bd32233bfbcf99aded98b1beed5f744911dfa248484c0d5",
+      "samples": 336280,
+      "duration_sec": 2627.1875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 336280
+    },
+    {
+      "record_id": 22,
+      "subject": 4,
+      "trial": 1,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record22.mat",
+      "sha256": "3e896f51937280e411f80d05f7970d4ad44572b4e309e0c20687431a956da325",
+      "samples": 324764,
+      "duration_sec": 2537.21875,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 324764
+    },
+    {
+      "record_id": 23,
+      "subject": 4,
+      "trial": 2,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record23.mat",
+      "sha256": "b19ff4951a916a380089d4d686e1e25bdf5dadd51e7a9d89bc9847a828a64344",
+      "samples": 388088,
+      "duration_sec": 3031.9375,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 388088
+    },
+    {
+      "record_id": 24,
+      "subject": 4,
+      "trial": 3,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record24.mat",
+      "sha256": "36e0b94813bd2841bb69ca358d2aa59f17c379b967aade21804c3f407beecad9",
+      "samples": 360928,
+      "duration_sec": 2819.75,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 360928
+    },
+    {
+      "record_id": 25,
+      "subject": 4,
+      "trial": 4,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record25.mat",
+      "sha256": "83129aa0e6682fa575548225fd913437f710444a71a380b4a026375bbc2417b7",
+      "samples": 415164,
+      "duration_sec": 3243.46875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 415164
+    },
+    {
+      "record_id": 26,
+      "subject": 4,
+      "trial": 5,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record26.mat",
+      "sha256": "72ceb8b92e1b1ce0914497a1fcf03bac69b98915d92c6a5ba26c20c71f283a05",
+      "samples": 363232,
+      "duration_sec": 2837.75,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 363232
+    },
+    {
+      "record_id": 27,
+      "subject": 4,
+      "trial": 6,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record27.mat",
+      "sha256": "5ca37610f50614d5703f1dd6b6679df695be0455a805d46279c7a78cb5ab7a79",
+      "samples": 347548,
+      "duration_sec": 2715.21875,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 347548
+    },
+    {
+      "record_id": 28,
+      "subject": 4,
+      "trial": 7,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record28.mat",
+      "sha256": "7f4d0605c62c1dbbf6258869552cc46079b3add5e562f5f22848cebabeaee041",
+      "samples": 214540,
+      "duration_sec": 1676.09375,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "duration_below_30min"
+      ],
+      "used_samples": 214540
+    },
+    {
+      "record_id": 29,
+      "subject": 5,
+      "trial": 1,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record29.mat",
+      "sha256": "f5e1193ff5d4162df83498473eda5373b122bde770719b8213dfae8b2e179112",
+      "samples": 424608,
+      "duration_sec": 3317.25,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 424608
+    },
+    {
+      "record_id": 30,
+      "subject": 5,
+      "trial": 2,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record30.mat",
+      "sha256": "a1b351b8232eb2e19c322f1b3bc15d95cf98bab205b4e807fd47793e37a99cba",
+      "samples": 349008,
+      "duration_sec": 2726.625,
+      "constant_channels": [],
+      "excluded": true,
+      "exclusion_reasons": [
+        "habituation"
+      ],
+      "used_samples": 349008
+    },
+    {
+      "record_id": 31,
+      "subject": 5,
+      "trial": 3,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record31.mat",
+      "sha256": "5137b0ea5878ae216baf8c94062c9f5125776b7dc97da0a6c76429e7f11bcef3",
+      "samples": 428848,
+      "duration_sec": 3350.375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 428848
+    },
+    {
+      "record_id": 32,
+      "subject": 5,
+      "trial": 4,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record32.mat",
+      "sha256": "8fd742964bd6d7c0ba66e4d307294bc303831023bee94509e762bad372588580",
+      "samples": 483732,
+      "duration_sec": 3779.15625,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 483732
+    },
+    {
+      "record_id": 33,
+      "subject": 5,
+      "trial": 5,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record33.mat",
+      "sha256": "0960433443bbdb5ccd30188bc89a0095356694136ea73dd58d6c02d99d004adc",
+      "samples": 483376,
+      "duration_sec": 3776.375,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 483376
+    },
+    {
+      "record_id": 34,
+      "subject": 5,
+      "trial": 6,
+      "path": "D:\\FYP CODE\\Deliverables\\Source Code\\EEG Data\\eeg_record34.mat",
+      "sha256": "13c8d921d2d0b38b9d34e23c84670f33b9a08b4ae8f36f2c3fcfab1637da5f9a",
+      "samples": 408976,
+      "duration_sec": 3195.125,
+      "constant_channels": [],
+      "excluded": false,
+      "exclusion_reasons": [],
+      "used_samples": 408976
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pyriemann": "0.12",
+      "torch": "2.14.0"
+    },
+    "platform": "Windows-11-10.0.26300-SP0",
+    "device": "cpu",
+    "cuda_runtime": null,
+    "cuda_driver": null,
+    "cudnn": null,
+    "gpu_names": [],
+    "torch_threads": 4,
+    "deterministic_algorithms": true
+  },
+  "channel_mapping": {
+    "ED_F7": 4,
+    "ED_F3": 5,
+    "ED_P7": 8,
+    "ED_O1": 9,
+    "ED_O2": 10,
+    "ED_P8": 11,
+    "ED_AF4": 16
+  },
+  "channel_mapping_semantics": "SDK storage labels to zero-based full o.data column indices; not anatomical labels",
+  "channel_source": "https://www.kaggle.com/datasets/inancigdem/eeg-data-for-mental-attention-state-detection/discussion/104782",
+  "reported_scalp_sites_unordered": [
+    "F3",
+    "F4",
+    "Fz",
+    "C3",
+    "C4",
+    "Cz",
+    "Pz"
+  ],
+  "anatomical_crosswalk": "Unavailable; no channel-specific scalp interpretation is made",
+  "class_names": [
+    "Focused",
+    "Unfocused",
+    "Drowsy"
+  ],
+  "bands": {
+    "Delta": [
+      0.5,
+      4.0
+    ],
+    "Theta": [
+      4.0,
+      8.0
+    ],
+    "Alpha": [
+      8.0,
+      13.0
+    ],
+    "Beta": [
+      13.0,
+      30.0
+    ]
+  },
+  "baseline_assumption": "Instructed focused phase, not a state-neutral resting baseline",
+  "eda_exposure": "All five participants were exposed during descriptive EDA; no EDA-fitted transforms reused",
+  "batch_policy": "shuffle=True, drop_last=True, num_workers=0; used/dropped windows logged per epoch",
+  "stronger_branch_rule": "Equal mean inner macro-F1 at each run's selected epoch across four rotations and three seeds; exact tie covariance",
+  "duration_common_samples": 214540
+}

@@ -1,0 +1,319 @@
+{
+  "scope": "Descriptive EDA only; no classifier results",
+  "channel_note": "Device storage labels only; ordered relocated scalp-site crosswalk unavailable.",
+  "baseline": {
+    "version": "chapter3-eda-author-channels-2026-09-17",
+    "channels": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      16
+    ],
+    "channel_names": [
+      "ED_F7",
+      "ED_F3",
+      "ED_P7",
+      "ED_O1",
+      "ED_O2",
+      "ED_P8",
+      "ED_AF4"
+    ],
+    "channel_source": "https://www.kaggle.com/datasets/inancigdem/eeg-data-for-mental-attention-state-detection/discussion/104782",
+    "channel_note": "Device storage labels only; ordered relocated scalp-site crosswalk unavailable.",
+    "records": 34,
+    "retained_records": 23,
+    "class_counts": {
+      "Focused": 6141,
+      "Unfocused": 5520,
+      "Drowsy": 19749
+    },
+    "transition_excluded": 2760,
+    "covariance_nonpositive": {
+      "ML SCM (L)": 0,
+      "OAS": 0,
+      "OAS + 1e-6 I": 0,
+      "Source SCM (L-1)": 0
+    },
+    "covariance_sampling": "At most 24 equally spaced candidate windows per record; transition exclusions then applied",
+    "covariance_audit_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scaling_fit_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scaling_scope": "Pooled descriptive reference only; never used for classifier evaluation",
+    "filter": "Baseline causal 0.5\u201350 Hz followed by four bands, no notch; zero state per record",
+    "scoring_scope": "Pre-calibration descriptive windows, not classifier results",
+    "source_sha256": {
+      "eeg_record1.mat": "8873ff1f80df3a7e55e58238b6d09221c177fb260e3004449526728fb74f7faf",
+      "eeg_record2.mat": "bd57f1cbf3e5c5575c3915b971e696839a0c7f401bf2cb338553ffb88689ff5f",
+      "eeg_record3.mat": "d2bb517ebbaf67657cc990f60d876de1d26c629755254c1070889683bf8042f5",
+      "eeg_record4.mat": "7d0ddad97651924434f9f4699538f1617b34ef9dd744f82924b3129893bba55a",
+      "eeg_record5.mat": "09dc9ae254de9b1c00f50fdab090a6987782b3e308ad652580cc6e11167c9431",
+      "eeg_record6.mat": "94d50ac29506494f0c8f38ccd1d390e2b92881d1a76892fa08d0b2d9acb24572",
+      "eeg_record7.mat": "36e11a46e7cac762c7d6055a58e9e92339582ff6c1f3a6dc6ce63bdda70a73d5",
+      "eeg_record8.mat": "4a8cceb411ea932ed23b42668733f5de7c0cb7b9b0176e78965a623bba97fbb7",
+      "eeg_record9.mat": "00c13bc8f09f7da81570eb22f89311c336c918112f163d3589b34dbf38c3ab9b",
+      "eeg_record10.mat": "71dcb42ba2a609bbd912aef720e42c8c8bbd6b707c6f39433f542a463531ab63",
+      "eeg_record11.mat": "bd68aca8035d25d578822405a54aab743f9d6eac395d64f8af8977b9cd1c29b6",
+      "eeg_record12.mat": "8937710840c2a4109b6e8c29c7454f8a89c1d46e1155739bfe40e8702cd4e2aa",
+      "eeg_record13.mat": "95c9f765f60f2d30fe2b4781ddcb9a4f1b3f5d57b24b1d403784b0fa3f0072b5",
+      "eeg_record14.mat": "d92ccd361f73d9eb60c293fa8197cb82d22e56b32611202c1b7d312252dd8d11",
+      "eeg_record15.mat": "e8be8306674c32c31b0adc87eca71c945ef7111fcc3ed3f2e00b7d2b09ef77da",
+      "eeg_record16.mat": "d238f5460f77b7f7a30d2fd964640141bf7ac0cb6806f7ec31999d7a6a5ec0f8",
+      "eeg_record17.mat": "e8efbb4eb003d3aafe492f6364513af3209be9a474d7fa0ea7cfd54df7da7e40",
+      "eeg_record18.mat": "0df8904fae2774fe226f27f90744abdc09a58f63caaff047e52724eb97824ff1",
+      "eeg_record19.mat": "2464cd1e3f43198927a036eabec7339555d33941514e45ed02258f10cc47e61a",
+      "eeg_record20.mat": "019b76e2dbfd9deeb3195e89ffcbdfe5c0c3c9c3422db0506f6e9ac8e153fc71",
+      "eeg_record21.mat": "8fc39064143dc4972bd32233bfbcf99aded98b1beed5f744911dfa248484c0d5",
+      "eeg_record22.mat": "3e896f51937280e411f80d05f7970d4ad44572b4e309e0c20687431a956da325",
+      "eeg_record23.mat": "b19ff4951a916a380089d4d686e1e25bdf5dadd51e7a9d89bc9847a828a64344",
+      "eeg_record24.mat": "36e0b94813bd2841bb69ca358d2aa59f17c379b967aade21804c3f407beecad9",
+      "eeg_record25.mat": "83129aa0e6682fa575548225fd913437f710444a71a380b4a026375bbc2417b7",
+      "eeg_record26.mat": "72ceb8b92e1b1ce0914497a1fcf03bac69b98915d92c6a5ba26c20c71f283a05",
+      "eeg_record27.mat": "5ca37610f50614d5703f1dd6b6679df695be0455a805d46279c7a78cb5ab7a79",
+      "eeg_record28.mat": "7f4d0605c62c1dbbf6258869552cc46079b3add5e562f5f22848cebabeaee041",
+      "eeg_record29.mat": "f5e1193ff5d4162df83498473eda5373b122bde770719b8213dfae8b2e179112",
+      "eeg_record30.mat": "a1b351b8232eb2e19c322f1b3bc15d95cf98bab205b4e807fd47793e37a99cba",
+      "eeg_record31.mat": "5137b0ea5878ae216baf8c94062c9f5125776b7dc97da0a6c76429e7f11bcef3",
+      "eeg_record32.mat": "8fd742964bd6d7c0ba66e4d307294bc303831023bee94509e762bad372588580",
+      "eeg_record33.mat": "0960433443bbdb5ccd30188bc89a0095356694136ea73dd58d6c02d99d004adc",
+      "eeg_record34.mat": "13c8d921d2d0b38b9d34e23c84670f33b9a08b4ae8f36f2c3fcfab1637da5f9a"
+    }
+  },
+  "waveform_statistics": [
+    {
+      "channel": "ED_F7",
+      "raw_mean": "3961.012820512821",
+      "filtered_mean": "-0.17574306233412973",
+      "raw_std": "131.46482440101047",
+      "filtered_std": "32.266973806061024"
+    },
+    {
+      "channel": "ED_F3",
+      "raw_mean": "5062.279380341881",
+      "filtered_mean": "-1.5513996046192298",
+      "raw_std": "198.45845137865356",
+      "filtered_std": "64.76340389328924"
+    },
+    {
+      "channel": "ED_P7",
+      "raw_mean": "4344.108173076924",
+      "filtered_mean": "-1.3141241824025756",
+      "raw_std": "187.37994504437057",
+      "filtered_std": "58.92826808307946"
+    },
+    {
+      "channel": "ED_O1",
+      "raw_mean": "4226.581730769231",
+      "filtered_mean": "0.3892337077963374",
+      "raw_std": "196.1399879647561",
+      "filtered_std": "46.648494912036426"
+    },
+    {
+      "channel": "ED_O2",
+      "raw_mean": "3967.0454059829062",
+      "filtered_mean": "0.6947145635641415",
+      "raw_std": "217.9321055596733",
+      "filtered_std": "55.074343897973144"
+    },
+    {
+      "channel": "ED_P8",
+      "raw_mean": "4162.478632478634",
+      "filtered_mean": "-1.1813765829282787",
+      "raw_std": "165.17540545262847",
+      "filtered_std": "58.716416252161046"
+    },
+    {
+      "channel": "ED_AF4",
+      "raw_mean": "4164.4807692307695",
+      "filtered_mean": "-1.115440146408386",
+      "raw_std": "92.56654093019166",
+      "filtered_std": "44.02196970142937"
+    }
+  ],
+  "signal_summary": {
+    "correlation": {
+      "2": [
+        0.9231017569854331,
+        0.9165541187155426,
+        0.9131035574668254,
+        0.9206934236935673,
+        0.9230539209344445
+      ],
+      "15": [
+        0.24320560891426748,
+        0.19541175895090843,
+        0.1710977283653395,
+        0.21469516048954684,
+        0.19956725030633743
+      ]
+    },
+    "split_half_distances": {
+      "1": [
+        1.72580259183487,
+        1.4450601796745448,
+        1.684986583013621
+      ],
+      "2": [
+        1.6493782514982105,
+        1.4269546435811111,
+        1.4446226209876634
+      ],
+      "3": [
+        2.7744049375253574,
+        1.9590339253628137,
+        1.4533745959475382
+      ],
+      "4": [
+        4.005415068043609,
+        3.589975646521615,
+        3.064354847988968
+      ],
+      "5": [
+        3.695129471932789,
+        2.6684633507501703,
+        2.802012062940726
+      ]
+    },
+    "median_notch_minus_broad_db": -1.6906986361984013,
+    "raw_positive_line_prominence": 10,
+    "raw_session_channel_pairs": 168,
+    "calibration_nearzero_coordinates": 0,
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "record_counts": {
+      "primary_30min_minimum": 23,
+      "include_short_records": 24,
+      "common_duration": 24
+    },
+    "scope": "24 post-habituation records from 5 participants, including short record 28; primary counts exclude 28",
+    "weighting": "Equal sessions within each participant; four bands; overlap additionally averages channel/state correlations",
+    "limitations": "Descriptive only; no significance tests, independence claim or classifier performance inference"
+  },
+  "participant_calibration": [
+    {
+      "subject": "1",
+      "duration_sec": "60",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "1.443895442822731",
+      "mean_dense_sparse_std_relative_l2": "0.4965844034507502"
+    },
+    {
+      "subject": "1",
+      "duration_sec": "120",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.7304218746270832",
+      "mean_dense_sparse_std_relative_l2": "0.528385668652027"
+    },
+    {
+      "subject": "1",
+      "duration_sec": "180",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.5304971316829556",
+      "mean_dense_sparse_std_relative_l2": "0.5277311971453795"
+    },
+    {
+      "subject": "2",
+      "duration_sec": "60",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "1.4388774104514923",
+      "mean_dense_sparse_std_relative_l2": "0.4841895239979556"
+    },
+    {
+      "subject": "2",
+      "duration_sec": "120",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.7469831162279623",
+      "mean_dense_sparse_std_relative_l2": "0.5126968494380122"
+    },
+    {
+      "subject": "2",
+      "duration_sec": "180",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.5032986828709909",
+      "mean_dense_sparse_std_relative_l2": "0.5138241031110266"
+    },
+    {
+      "subject": "3",
+      "duration_sec": "60",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "1.3956574072796135",
+      "mean_dense_sparse_std_relative_l2": "0.4600651870994928"
+    },
+    {
+      "subject": "3",
+      "duration_sec": "120",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.7286973715546505",
+      "mean_dense_sparse_std_relative_l2": "0.4945469958187575"
+    },
+    {
+      "subject": "3",
+      "duration_sec": "180",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.5045855571419473",
+      "mean_dense_sparse_std_relative_l2": "0.49170230662844333"
+    },
+    {
+      "subject": "4",
+      "duration_sec": "60",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "1.724441613949431",
+      "mean_dense_sparse_std_relative_l2": "0.38604351177683405"
+    },
+    {
+      "subject": "4",
+      "duration_sec": "120",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.8417683925484626",
+      "mean_dense_sparse_std_relative_l2": "0.36865611384199587"
+    },
+    {
+      "subject": "4",
+      "duration_sec": "180",
+      "sessions": "5",
+      "mean_dense_sparse_reference_distance": "0.5468371432673097",
+      "mean_dense_sparse_std_relative_l2": "0.3591699165821461"
+    },
+    {
+      "subject": "5",
+      "duration_sec": "60",
+      "sessions": "4",
+      "mean_dense_sparse_reference_distance": "1.6534767623531934",
+      "mean_dense_sparse_std_relative_l2": "0.4561518915034616"
+    },
+    {
+      "subject": "5",
+      "duration_sec": "120",
+      "sessions": "4",
+      "mean_dense_sparse_reference_distance": "0.7231644814538949",
+      "mean_dense_sparse_std_relative_l2": "0.42688830962670143"
+    },
+    {
+      "subject": "5",
+      "duration_sec": "180",
+      "sessions": "4",
+      "mean_dense_sparse_reference_distance": "0.482368033185766",
+      "mean_dense_sparse_std_relative_l2": "0.41658507883922047"
+    }
+  ],
+  "primary_post120_evaluable_windows": 30030,
+  "count_crosscheck": "Primary pre-calibration class counts, transition exclusions and record counts agree across both exporters"
+}

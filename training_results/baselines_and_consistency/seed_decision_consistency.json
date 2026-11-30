@@ -1,0 +1,322 @@
+[
+  {
+    "condition": "zero_calibration",
+    "model": "amplitude_only",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.8290028869642461,
+    "mean_pairwise_kappa": 0.7232935711870438,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "amplitude_only",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8199660513473371,
+    "mean_pairwise_kappa": 0.725520659352596,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "amplitude_only",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8228284728755094,
+    "mean_pairwise_kappa": 0.7234883766333923,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "amplitude_only",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.960152802476454,
+    "mean_pairwise_kappa": 0.7220849143745264,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "amplitude_only",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8746628589560527,
+    "mean_pairwise_kappa": 0.683521157988511,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "covariance_only",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.7673217854763491,
+    "mean_pairwise_kappa": 0.590315082970757,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "covariance_only",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8573095692764693,
+    "mean_pairwise_kappa": 0.7472184342804984,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "covariance_only",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8274798787498693,
+    "mean_pairwise_kappa": 0.7401945242604276,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "covariance_only",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.8025423170651386,
+    "mean_pairwise_kappa": 0.4828000278246229,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "covariance_only",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8781003754825744,
+    "mean_pairwise_kappa": 0.679283906153025,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_euclidean",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.75,
+    "mean_pairwise_kappa": 0.47531028123314334,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_euclidean",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8661680458306811,
+    "mean_pairwise_kappa": 0.782513720560559,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_euclidean",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8468171840702414,
+    "mean_pairwise_kappa": 0.770078949849264,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_euclidean",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9614700652045051,
+    "mean_pairwise_kappa": 0.734794804698868,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_euclidean",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8734465069543603,
+    "mean_pairwise_kappa": 0.720691015832395,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_poincare",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.7471130357539417,
+    "mean_pairwise_kappa": 0.4872973478682512,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_poincare",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8672819859961808,
+    "mean_pairwise_kappa": 0.7777485562355277,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_poincare",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8441517717152712,
+    "mean_pairwise_kappa": 0.7659318620344834,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_poincare",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9649608114338405,
+    "mean_pairwise_kappa": 0.7557993468535641,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "zero_calibration",
+    "model": "fused_poincare",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8773599873076313,
+    "mean_pairwise_kappa": 0.7202159632602109,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "amplitude_only",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.7139129469242728,
+    "mean_pairwise_kappa": 0.5456739864388862,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "amplitude_only",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8403352429450456,
+    "mean_pairwise_kappa": 0.7599686002393593,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "amplitude_only",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8205811644193582,
+    "mean_pairwise_kappa": 0.7296516714602398,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "amplitude_only",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9118092603569782,
+    "mean_pairwise_kappa": 0.8115399851746816,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "amplitude_only",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8819609709662065,
+    "mean_pairwise_kappa": 0.7616556177036719,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "covariance_only",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.8069065067732623,
+    "mean_pairwise_kappa": 0.7066206244108452,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "covariance_only",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.7940271589221304,
+    "mean_pairwise_kappa": 0.6880329281159007,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "covariance_only",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8152503397094177,
+    "mean_pairwise_kappa": 0.7167113753459162,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "covariance_only",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9004808008957387,
+    "mean_pairwise_kappa": 0.7643164272254451,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "covariance_only",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.8054365645988683,
+    "mean_pairwise_kappa": 0.6557155995975513,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_euclidean",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.8408283366644459,
+    "mean_pairwise_kappa": 0.7414559688424792,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_euclidean",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8174199023976235,
+    "mean_pairwise_kappa": 0.7162327511050162,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_euclidean",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8466603951081844,
+    "mean_pairwise_kappa": 0.768406757328934,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_euclidean",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9280774550484093,
+    "mean_pairwise_kappa": 0.792574259012202,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_euclidean",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.7651382939341055,
+    "mean_pairwise_kappa": 0.6102537956910014,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_poincare",
+    "subject": 1,
+    "mean_pairwise_agreement": 0.8310015545192094,
+    "mean_pairwise_kappa": 0.7316938115572998,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_poincare",
+    "subject": 2,
+    "mean_pairwise_agreement": 0.8043708890303415,
+    "mean_pairwise_kappa": 0.6997008702411712,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_poincare",
+    "subject": 3,
+    "mean_pairwise_agreement": 0.8561722588063133,
+    "mean_pairwise_kappa": 0.78246441211926,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_poincare",
+    "subject": 4,
+    "mean_pairwise_agreement": 0.9403938615556872,
+    "mean_pairwise_kappa": 0.8164402505797684,
+    "n_seed_pairs": 3
+  },
+  {
+    "condition": "calibrated",
+    "model": "fused_poincare",
+    "subject": 5,
+    "mean_pairwise_agreement": 0.7885662911840923,
+    "mean_pairwise_kappa": 0.6471681219221777,
+    "n_seed_pairs": 3
+  }
+]

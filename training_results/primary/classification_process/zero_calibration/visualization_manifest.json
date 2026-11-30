@@ -1,0 +1,14 @@
+{
+  "source_run": "D:\\FYP CODE\\results_project1_v4\\definitive\\primary\\zero_calibration\\fused_poincare\\seed_2026\\subject_1",
+  "source_signature": "085e7a170d4ff34af88fc4f3ffc8543a7c5d4b1b1c1ad94f38ccebfb72f798ca",
+  "record": 3,
+  "windows": 1208,
+  "video_frames": 1208,
+  "video_sampled": false,
+  "fps": 6,
+  "visualizer_sha256": "cfea5b923f84f7cea7d87dbd4d3f4dc0ece49b5240bd2896d82ec98dbff22b5e",
+  "prediction_archive_sha256": "43747dad7b1d20c496d5a09e5d64e4ea6c27ce26d5e9080dc1328096cec30329",
+  "html_contains_all_windows": true,
+  "projection": "Post-hoc PCA of saved 32-D held-out embeddings; for display only; distances are not preserved",
+  "no_metrics_recomputed": true
+}

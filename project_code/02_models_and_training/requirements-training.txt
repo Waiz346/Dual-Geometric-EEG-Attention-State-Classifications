@@ -1,0 +1,9 @@
+# Versions used for the local CPU verification; the report's target is Python 3.13.7.
+# Install a CUDA-enabled PyTorch build for the intended RTX 3050 training machine.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pyriemann==0.12
+torch==2.14.0
+matplotlib==3.11.2
+imageio-ffmpeg==0.6.0

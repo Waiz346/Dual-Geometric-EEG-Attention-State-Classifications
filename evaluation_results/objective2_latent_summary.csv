@@ -1,0 +1,17 @@
+condition,model,metric,n_participants,mean,sample_sd,n_defined,n_undefined
+zero_calibration,fused_euclidean,embedding_norm_mean,5,2.970892294247945,1.214345079813436,5,0
+zero_calibration,fused_euclidean,embedding_norm_std,5,1.3453987836837769,0.31966952537783727,5,0
+zero_calibration,fused_euclidean,boundary_saturation_rate_ge_0_99,5,,,0,5
+zero_calibration,fused_euclidean,top_two_logit_margin_mean,5,1.5356082916259766,0.3626807127074189,5,0
+zero_calibration,fused_poincare,embedding_norm_mean,5,0.9324744820594788,0.049267002631741316,5,0
+zero_calibration,fused_poincare,embedding_norm_std,5,0.06650367490947247,0.035648175358358805,5,0
+zero_calibration,fused_poincare,boundary_saturation_rate_ge_0_99,5,0.3687073619412024,0.31893652997306166,5,0
+zero_calibration,fused_poincare,top_two_logit_margin_mean,5,1.7219072818756103,0.3273671822634822,5,0
+calibrated,fused_euclidean,embedding_norm_mean,5,2.578446841239929,1.0212469655915668,5,0
+calibrated,fused_euclidean,embedding_norm_std,5,1.2736297090848288,0.41421430362846756,5,0
+calibrated,fused_euclidean,boundary_saturation_rate_ge_0_99,5,,,0,5
+calibrated,fused_euclidean,top_two_logit_margin_mean,5,1.487284008661906,0.38501315279122517,5,0
+calibrated,fused_poincare,embedding_norm_mean,5,0.9274148543675741,0.04128517950642675,5,0
+calibrated,fused_poincare,embedding_norm_std,5,0.06887417845427989,0.025431397185097678,5,0
+calibrated,fused_poincare,boundary_saturation_rate_ge_0_99,5,0.2729693891466406,0.26391663774391605,5,0
+calibrated,fused_poincare,top_two_logit_margin_mean,5,1.6886624018351235,0.4600227332021295,5,0

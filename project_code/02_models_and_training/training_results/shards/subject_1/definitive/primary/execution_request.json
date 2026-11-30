@@ -1,0 +1,21 @@
+{
+  "models": [
+    "amplitude_only",
+    "covariance_only",
+    "fused_euclidean",
+    "fused_poincare"
+  ],
+  "conditions": [
+    "zero_calibration",
+    "calibrated"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "subjects": [
+    1
+  ],
+  "resume": true
+}
