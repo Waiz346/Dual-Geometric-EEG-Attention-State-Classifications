@@ -1,9 +1,5 @@
 # Dual Geometric EEG Attention State Classifications
 
-Author: Wai Yan Ching (25WMR09629)  
-Programme: Bachelor in Data Science (Honours) (RDS)  
-Course: BMCS3414 Project II  
-Supervisor: Assoc. Prof. Dr. Goh Ching Pang  
 
 This repository contains the source code, raw EEG dataset, automated tests, and verified outputs for a five-participant leave-one-subject-out (LOSO) study of three-class attention state classification (Focused, Unfocused, Drowsy). The pipeline combines Oracle Approximating Shrinkage (OAS) Riemannian tangent descriptors with band log10-variance features in Euclidean and Poincare prototype neural classifiers, evaluated under zero-calibration and 120 s session-calibration protocols.
 
